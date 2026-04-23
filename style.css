@@ -1,0 +1,68 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+header{
+    
+    background-color: antiquewhite;
+}
+nav{
+    display: flex;
+    max-width: 1200px;
+    margin: 0px auto;
+    /* justify-content: space-between; */
+    justify-content: space-around;
+    align-items: center;
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 15px;
+}
+ul li{
+    background-color:orange;
+    padding: 5px;
+    border-radius: 5px;
+} 
+ul li:hover{
+    background-color: aquamarine;
+    
+}
+
+#btn button{
+    padding: 5px;
+    border: none;
+    background-color: brown;
+    color: aliceblue;
+    border-radius: 7px;
+}
+img{
+    width:200px;
+    height: 100px;
+    /* border: 1px solid brown; */
+    border-radius: 10px;
+}
+.MainCard{
+    display: flex;
+    
+    max-width: 1200px;
+    margin: 0px auto;
+    /* justify-content: space-between; */
+    justify-content: space-around;
+}
+.card{
+    width: 200px;
+    border: 1px solid black;
+    border-radius: 7px;
+    padding: 5px;
+}
+.btn1{
+    border: none;
+    background-color: orangered;
+    padding: 5px;
+    border-radius: 7px;
+}
+.btn1:hover{
+    background-color: blueviolet;
+}
+
